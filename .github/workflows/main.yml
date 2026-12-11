@@ -8,12 +8,18 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - run: "mvn build"
+      - uses: actions/checkout@v4
+      - name: Build
+        run: "mvn build"
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: "mvn test"
+      - uses: actions/checkout@v4
+      - name: Run tests
+        run: "mvn test"
   package:
     runs-on: ubuntu-latest
     steps:
-      - run: "mvn package"
+      - uses: actions/checkout@v4
+      - name: Package
+        run: "mvn package"
