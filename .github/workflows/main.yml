@@ -1,0 +1,17 @@
+name: pipeline
+on:
+  pull_request:
+    branches: develop, main
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: "mvn build"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: "mvn test"
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - run: "mvn package"
