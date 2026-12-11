@@ -3,6 +3,7 @@ public class Calculator {
         return a + b;
     }
     public int substract(int a, int b) {
-        return (a - b)/0;
+        //this doesn't fail
+        return a - b;
     }
 }
